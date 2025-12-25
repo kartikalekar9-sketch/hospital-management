@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f7;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #0056b3;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #003f7f;
+        }
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h2 {
+            color: #007bff;
+        }
+        .card {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+            max-width: 500px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hospital Management System</h1>
+        <p>Efficient, Secure, and Organized Healthcare</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#patients">Patients</a>
+        <a href="#appointments">Appointments</a>
+        <a href="#billing">Billing</a>
+        <a href="#departments">Departments</a>
+        <a href="#reports">Reports</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to Our Hospital</h2>
+        <p>Providing digital solutions for smooth hospital management and improved patient care.</p>
+    </section>
+
+    <!-- Patient Management Section -->
+    <section id="patients">
+        <h2>Patient Management</h2>
+        <div class="card">
+            <h3>Add New Patient</h3>
+            <input type="text" placeholder="Patient Name">
+            <input type="text" placeholder="Age">
+            <input type="text" placeholder="Gender">
+            <input type="text" placeholder="Medical History">
+            <button onclick="alert('Patient Added Successfully')">Add Patient</button>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointments">
+        <h2>Appointment Scheduling</h2>
+        <div class="card">
+            <h3>Book Appointment</h3>
+            <input type="text" placeholder="Patient Name">
+            <input type="text" placeholder="Doctor Name">
+            <input type="date">
+            <input type="time">
+            <button onclick="alert('Appointment Scheduled')">Schedule</button>
+        </div>
+    </section>
+
+    <!-- Billing Section -->
+    <section id="billing">
+        <h2>Billing Management</h2>
+        <div class="card">
+            <h3>Generate Bill</h3>
+            <input type="text" placeholder="Patient Name">
+            <input type="text" placeholder="Services">
+            <input type="number" placeholder="Amount">
+            <button onclick="alert('Bill Generated')">Generate Bill</button>
+        </div>
+    </section>
+
+    <!-- Department Section -->
+    <section id="departments">
+        <h2>Department Coordination</h2>
+        <div class="card">
+            <h3>Departments</h3>
+            <p>Pharmacy, Laboratory, Radiology, Emergency, and more are integrated for seamless workflow.</p>
+        </div>
+    </section>
+
+    <!-- Reports Section -->
+    <section id="reports">
+        <h2>Reports & Analytics</h2>
+        <div class="card">
+            <h3>Generate Reports</h3>
+            <p>View patient history, doctor performance, and financial summaries to make informed decisions.</p>
+            <button onclick="alert('Report Generated')">Generate Report</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="card">
+            <p>Email: info@hospital.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: 123 Health Street, City, State</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Hospital Management System. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
